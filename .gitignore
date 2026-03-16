@@ -1,0 +1,23 @@
+# Git & GitHub
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Media & Static
+media/
+static/
+!static/keep
